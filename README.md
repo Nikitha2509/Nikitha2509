@@ -94,10 +94,10 @@ Right now I'm sharpening my foundations in **Data Structures & Algorithms**, div
 ### 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+  <a href="https://www.linkedin.com/in/nikitha-sathish-1547bb36a/">
     <img src="https://img.shields.io/badge/LinkedIn-CFE2FF?style=for-the-badge&logo=linkedin&logoColor=1E293B" alt="LinkedIn" />
   </a>
-  <a href="mailto:YOUR-EMAIL@example.com">
+  <a href="mailto:nikithasat@gmail.com">
     <img src="https://img.shields.io/badge/Email-F6E7C1?style=for-the-badge&logo=gmail&logoColor=1E293B" alt="Email" />
   </a>
   <a href="https://github.com/Nikitha2509">
