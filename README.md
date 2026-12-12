@@ -13,11 +13,15 @@
 
 <br />
 
+<img align="left" width="190" src="./github_avatar_portrait_1797006189258.jpg" alt="Nikitha illustrated portrait" />
+
 ### Hey, I'm Nikitha! 👋
 
 I'm a **Computer Science Engineering student** passionate about **Artificial Intelligence, Machine Learning, Generative AI, and Software Development**. I love turning curiosity into practical technology and building **meaningful solutions for real-world problems**.
 
 I enjoy **building end-to-end projects, solving tricky problems, and exploring emerging tech**—always pushing myself to write cleaner code and create tools that genuinely make an impact.
+
+<br clear="left" />
 
 ---
 
